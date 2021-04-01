@@ -1,3 +1,4 @@
 Welcome to the ecallcentre wiki!
 
-[TechDoc](TechDoc)
+[ТЗ на проект](TechDoc)
+[FAQ - Вопросы и ответы](FrequentlyAskedQuestion)
