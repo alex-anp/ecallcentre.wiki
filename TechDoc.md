@@ -58,4 +58,5 @@
 * Суть заявки
 * Статус
 * Пометки исполнителя
+
 ![](https://raw.githubusercontent.com/alex-anp/ecallcentre/main/images/ClientInfo.png)
